@@ -1,4 +1,4 @@
-### grub-cachyos-nvidia
+## grub-cachyos-nvidia
 
 ### !! Use only on [CachyOS](https://cachyos.org) or other Arch-based !!
 
