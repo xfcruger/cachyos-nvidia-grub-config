@@ -15,6 +15,8 @@ GRUB_GFXMODE=1920x1080,auto
 GRUB_THEME='/usr/share/grub/themes/cachyos/theme.txt'
 GRUB_CMDLINE_LINUX_DEFAULT='nvidia-drm.modeset=1 nvidia_drm.fbdev=1 nvidia.NVreg_UsePageAttributeTable=1 nvidia.NVreg_EnablePCIeGen3=1 idle=nomwait threadirqs preempt=full nowatchdog nmi_watchdog=0 tsc=reliable clocksource=tsc split_lock_detect=off transparent_hugepage=always quiet loglevel=0 rd.systemd.show_status=auto rd.udev.log_level=3'
 ```
+
+
 * **NVIDIA:** `nvidia-drm.modeset=1`, `nvidia_drm.fbdev=1`, `NVreg_UsePageAttributeTable=1`, `NVreg_EnablePCIeGen3=1` (X11/DRM KMS + PAT + PCIe Gen3)
 
 • **Kernel & Latency:** `preempt=full`, `threadirqs`, `idle=nomwait`, `split_lock_detect=off`, `transparent_hugepage=always`, `tsc=reliable`, `clocksource=tsc`, `nowatchdog`, `nmi_watchdog=0`
