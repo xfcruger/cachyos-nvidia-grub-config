@@ -18,13 +18,17 @@ clocksource=tsc split_lock_detect=off transparent_hugepage=always quiet loglevel
 ```
 
 • **NVIDIA:** nvidia-drm.modeset=1, nvidia_drm.fbdev=1, NVreg_UsePageAttributeTable=1, NVreg_EnablePCIeGen3=1 (Wayland/KMS + PAT + PCIe Gen3)
+
 • **Kernel & Latency:** preempt=full, threadirqs, idle=nomwait, split_lock_detect=off, transparent_hugepage=always, tsc=reliable clocksource=tsc, nowatchdog nmi_watchdog=0
+
 • **Menu:** CachyOS theme in 1920x1080, 3s timeout, OS Prober enabled
 
 ### Requirements:
 
 • **OS:** [CachyOS](https://cachyos.org) (or Arch-based)
+
 • **GPU:** NVIDIA (`nvidia` / `nvidia-open`)
+
 • **Boot:** GRUB (UEFI / GPT)
 
 ### Installation
