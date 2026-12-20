@@ -2,7 +2,7 @@ grub-cachyos-nvidia
 
 ### !! Use only on [CachyOS](https://cachyos.org) or other Arch-based !!
 
-### Custom [GRUB](https://ru.wikipedia.org/wiki/GNU_GRUB) config and install script for [CachyOS](https://cachyos.org) with NVIDIA GPUs. Sets up a 3s FullHD boot menu and adds kernel tweaks for lower latency and better frame pacing.
+### Custom [GRUB](https://www.gnu.org/software/grub/) config and install script for [CachyOS](https://cachyos.org) with NVIDIA GPUs. Sets up a 3s FullHD boot menu and adds kernel tweaks for lower latency and better frame pacing.
 
 ### What's inside
 
@@ -13,19 +13,24 @@ GRUB_TIMEOUT='3'
 GRUB_TIMEOUT_STYLE=menu
 GRUB_GFXMODE=1920x1080,auto
 GRUB_THEME='/usr/share/grub/themes/cachyos/theme.txt'
-GRUB_CMDLINE_LINUX_DEFAULT='nvidia-drm.modeset=1 nvidia_drm.fbdev=1 nvidia.NVreg_UsePageAttributeTable=1 nvidia.NVreg_EnablePCIeGen3=1 idle=nomwait threadirqs preempt=full nowatchdog nmi_watchdog=0 tsc=reliable
-clocksource=tsc split_lock_detect=off transparent_hugepage=always quiet loglevel=0 rd.systemd.show_status=auto rd.udev.log_level=3'
+GRUB_CMDLINE_LINUX_DEFAULT='nvidia-drm.modeset=1 nvidia_drm.fbdev=1 nvidia.NVreg_UsePageAttributeTable=1 nvidia.NVreg_EnablePCIeGen3=1 idle=nomwait threadirqs preempt=full nowatchdog nmi_watchdog=0 tsc=reliable clocksource=tsc split_lock_detect=off transparent_hugepage=always quiet loglevel=0 rd.systemd.show_status=auto rd.udev.log_level=3'
 ```
 
-• **NVIDIA:** nvidia-drm.modeset=1, nvidia_drm.fbdev=1, NVreg_UsePageAttributeTable=1, NVreg_EnablePCIeGen3=1 (Wayland/KMS + PAT + PCIe Gen3)
+* **NVIDIA:** `nvidia-drm.modeset=1`, `nvidia_drm.fbdev=1`, `NVreg_UsePageAttributeTable=1`, `NVreg_EnablePCIeGen3=1` (X11/DRM KMS + PAT + PCIe Gen3)
 
-• **Kernel & Latency:** preempt=full, threadirqs, idle=nomwait, split_lock_detect=off, transparent_hugepage=always, tsc=reliable clocksource=tsc, nowatchdog nmi_watchdog=0
+• **Kernel & Latency:** `preempt=full`, `threadirqs`, `idle=nomwait`, `split_lock_detect=off`, `transparent_hugepage=always`, `tsc=reliable`, `clocksource=tsc`, `nowatchdog`, `nmi_watchdog=0`
 
 • **Menu:** CachyOS theme in 1920x1080, 3s timeout, OS Prober enabled
 
-### Requirements:
+### Resources
+[CachyOS](https://cachyos.org) 
+[GNU GRUB](https://www.gnu.org/software/grub/) 
+[Arch Wiki (NVIDIA)](https://wiki.archlinux.org/title/NVIDIA)
+[Arch Wiki (GNU GRUB)](https://wiki.archlinux.org/title/GRUB)
 
-• **OS:** [CachyOS](https://cachyos.org) (or Arch-based)
+### Requirements
+
+• **OS:** CachyOS (or Arch-based)
 
 • **GPU:** NVIDIA (`nvidia` / `nvidia-open`)
 
@@ -53,7 +58,6 @@ clocksource=tsc split_lock_detect=off transparent_hugepage=always quiet loglevel
    ```bash
    systemctl reboot
    ```
-
 
 ### Verification
 
