@@ -1,10 +1,10 @@
 grub-cachyos-nvidia
 
-###!! Use only on [CachyOS](https://cachyos.org)or other Arch-based !!
+### !! Use only on [CachyOS](https://cachyos.org)or other Arch-based !!
 
-###Custom [GRUB](https://ru.wikipedia.org/wiki/GNU_GRUB) config and install script for [CachyOS](https://cachyos.org) with NVIDIA GPUs. Sets up a 3s FullHD boot menu and adds kernel tweaks for lower latency and better frame pacing.
+### Custom [GRUB](https://ru.wikipedia.org/wiki/GNU_GRUB) config and install script for [CachyOS](https://cachyos.org) with NVIDIA GPUs. Sets up a 3s FullHD boot menu and adds kernel tweaks for lower latency and better frame pacing.
 
-###What's inside
+### What's inside
 
 install.sh backs up your current /etc/default/grub, replaces it with the tuned grub config, and updates /boot/grub/grub.cfg.
 Main tweaks in /etc/default/grub:
@@ -21,13 +21,13 @@ clocksource=tsc split_lock_detect=off transparent_hugepage=always quiet loglevel
 • **Kernel & Latency:** preempt=full, threadirqs, idle=nomwait, split_lock_detect=off, transparent_hugepage=always, tsc=reliable clocksource=tsc, nowatchdog nmi_watchdog=0
 • **Menu:** CachyOS theme in 1920x1080, 3s timeout, OS Prober enabled
 
-###Requirements:
+### Requirements:
 
 • **OS:** [CachyOS](https://cachyos.org) (or Arch-based)
 • **GPU:** NVIDIA (`nvidia` / `nvidia-open`)
 • **Boot:** GRUB (UEFI / GPT)
 
-###Installation
+### Installation
 
 1. Clone the repository:
    ```bash
@@ -51,7 +51,7 @@ clocksource=tsc split_lock_detect=off transparent_hugepage=always quiet loglevel
    ```
 
 
-###Verification
+### Verification
 
 After reboot, check active kernel flags:
 ```bash
