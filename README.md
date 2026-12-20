@@ -30,11 +30,9 @@ GRUB_CMDLINE_LINUX_DEFAULT='nvidia-drm.modeset=1 nvidia_drm.fbdev=1 nvidia.NVreg
 
 ## Requirements
 
-• **OS:** CachyOS (or Arch-based)
-
-• **GPU:** NVIDIA (`nvidia` / `nvidia-open`)
-
-• **Boot:** GRUB (UEFI / GPT)
+* **OS:** CachyOS (or Arch-based)
+* **GPU:** NVIDIA (`nvidia` / `nvidia-open`)
+* **Boot:** GRUB (UEFI / GPT)
 
 ### Installation
 
