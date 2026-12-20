@@ -18,5 +18,5 @@ sudo cp -v "$SCRIPT_DIR/grub" /etc/default/grub
 echo "Regenerating GRUB configuration..."
 sudo grub-mkconfig -o /boot/grub/grub.cfg
 
-echo "✓ All set! Reboot to apply changes."
+echo "✓ All set!"
 
