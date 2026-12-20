@@ -38,7 +38,7 @@ GRUB_CMDLINE_LINUX_DEFAULT='nvidia-drm.modeset=1 nvidia_drm.fbdev=1 nvidia.NVreg
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/xfcruger/grub-cachyos-nvidia.git
+   git clone https://github.com/xfcruger/cachyos-grub-nvidia.git
    ```
 
 2. Go to directory:
