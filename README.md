@@ -19,9 +19,9 @@ GRUB_CMDLINE_LINUX_DEFAULT='nvidia-drm.modeset=1 nvidia_drm.fbdev=1 nvidia.NVreg
 
 * **NVIDIA:** `nvidia-drm.modeset=1`, `nvidia_drm.fbdev=1`, `NVreg_UsePageAttributeTable=1`, `NVreg_EnablePCIeGen3=1` (X11/DRM KMS + PAT + PCIe Gen3)
 
-• **Kernel & Latency:** `preempt=full`, `threadirqs`, `idle=nomwait`, `split_lock_detect=off`, `transparent_hugepage=always`, `tsc=reliable`, `clocksource=tsc`, `nowatchdog`, `nmi_watchdog=0`
+* **Kernel & Latency:** `preempt=full`, `threadirqs`, `idle=nomwait`, `split_lock_detect=off`, `transparent_hugepage=always`, `tsc=reliable`, `clocksource=tsc`, `nowatchdog`, `nmi_watchdog=0`
 
-• **Menu:** CachyOS theme in 1920x1080, 3s timeout, OS Prober enabled
+* **Menu:** CachyOS theme in 1920x1080, 3s timeout, OS Prober enabled
 
 ### Resources
 [CachyOS](https://cachyos.org) 
