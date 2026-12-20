@@ -1,4 +1,4 @@
-# CachyOS Grub Nvidia
+# CachyOS Nvidia Grub Config
 
 ## !! Use only on [CachyOS](https://cachyos.org) or other Arch-based !!
 
