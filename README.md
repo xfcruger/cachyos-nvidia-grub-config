@@ -1,8 +1,8 @@
-## grub-cachyos-nvidia
+# grub-cachyos-nvidia
 
 ### !! Use only on [CachyOS](https://cachyos.org) or other Arch-based !!
 
-### Custom [GRUB](https://www.gnu.org/software/grub/) config and install script for [CachyOS](https://cachyos.org) with NVIDIA GPUs. Sets up a 3s timeout FullHD boot menu and adds kernel tweaks for lower latency and better frame pacing.
+Custom [GRUB](https://www.gnu.org/software/grub/) config and install script for [CachyOS](https://cachyos.org) with NVIDIA GPUs. Sets up a 3s timeout FullHD boot menu and adds kernel tweaks for lower latency and better frame pacing.
 
 ### What's inside
 
@@ -23,10 +23,10 @@ GRUB_CMDLINE_LINUX_DEFAULT='nvidia-drm.modeset=1 nvidia_drm.fbdev=1 nvidia.NVreg
 * **Menu:** CachyOS theme in 1920x1080, 3s timeout, OS Prober enabled
 
 ### Resources
-[CachyOS](https://cachyos.org) 
-[GNU GRUB](https://www.gnu.org/software/grub/) 
-[Arch Wiki (NVIDIA)](https://wiki.archlinux.org/title/NVIDIA)
-[Arch Wiki (GNU GRUB)](https://wiki.archlinux.org/title/GRUB)
+* [CachyOS](https://cachyos.org) 
+* [GNU GRUB](https://www.gnu.org/software/grub/) 
+* [Arch Wiki (NVIDIA)](https://wiki.archlinux.org/title/NVIDIA)
+* [Arch Wiki (GNU GRUB)](https://wiki.archlinux.org/title/GRUB)
 
 ### Requirements
 
