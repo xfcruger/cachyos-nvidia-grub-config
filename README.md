@@ -1,6 +1,6 @@
 grub-cachyos-nvidia
 
-### !! Use only on [CachyOS](https://cachyos.org)or other Arch-based !!
+### !! Use only on [CachyOS](https://cachyos.org) or other Arch-based !!
 
 ### Custom [GRUB](https://ru.wikipedia.org/wiki/GNU_GRUB) config and install script for [CachyOS](https://cachyos.org) with NVIDIA GPUs. Sets up a 3s FullHD boot menu and adds kernel tweaks for lower latency and better frame pacing.
 
