@@ -65,3 +65,8 @@ After reboot, check active kernel flags:
 ```bash
 cat /proc/cmdline
 ```
+
+### License
+
+Distributed under the [MIT License](LICENSE). See `LICENSE` for more information.
+
